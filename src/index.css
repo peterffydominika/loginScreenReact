@@ -1,0 +1,146 @@
+/* src/index.css */
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+  background: linear-gradient(135deg, #f0f9ff, #e0f2fe);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.login-container {
+  background: white;
+  width: 110%;
+  max-width: 420px;
+  border-radius: 24px;
+  box-shadow: 0 25px 50px -12px rgb(0 0 0 / 0.25);
+  overflow: hidden;
+  border: 6px solid #ef4444;
+  transition: border-color 0.4s ease;
+}
+
+.login-container.logged-in {
+  border-color: #22c55e;
+}
+
+.header {
+  background: linear-gradient(to right, #4f46e5, #2563eb);
+  padding: 40px 32px;
+  color: white;
+  text-align: center;
+}
+
+.header h1 {
+  font-size: 36px;
+  font-weight: 700;
+  margin: 0 0 8px 0;
+}
+
+.header p {
+  opacity: 0.9;
+  margin: 0;
+  font-size: 18px;
+}
+
+.form {
+  padding: 40px 32px;
+}
+
+.input-group {
+  margin-bottom: 24px;
+}
+
+.input-group label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+  color: #374151;
+  font-size: 15px;
+}
+
+.input-group input {
+  width: 90%;
+  padding: 16px 20px;
+  border: 2px solid #d1d5db;
+  border-radius: 16px;
+  font-size: 18px;
+  transition: all 0.2s;
+}
+
+.input-group input:focus {
+  outline: none;
+  border-color: #6366f1;
+  box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.2);
+}
+
+.btn {
+  width: 100%;
+  padding: 18px;
+  font-size: 18px;
+  font-weight: 600;
+  border: none;
+  border-radius: 16px;
+  cursor: pointer;
+  transition: all 0.2s;
+  margin-top: 12px;
+}
+
+.btn-login {
+  background: #4f46e5;
+  color: white;
+}
+
+.btn-login:hover {
+  background: #4338ca;
+  transform: translateY(-2px);
+}
+
+.btn-login:disabled {
+  background: #818cf8;
+  cursor: not-allowed;
+}
+
+.btn-protected {
+  background: #10b981;
+  color: white;
+}
+
+.btn-protected:hover {
+  background: #059669;
+  transform: translateY(-2px);
+}
+
+.btn-logout {
+  background: #ef4444;
+  color: white;
+}
+
+.btn-logout:hover {
+  background: #dc2626;
+}
+
+.success-icon {
+  width: 80px;
+  height: 80px;
+  background: #d1fae5;
+  color: #10b981;
+  font-size: 48px;
+  border-radius: 9999px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 24px;
+}
+
+.data-box {
+  background: #111827;
+  color: #34d399;
+  padding: 20px;
+  border-radius: 16px;
+  font-family: monospace;
+  font-size: 14px;
+  overflow: auto;
+  max-height: 260px;
+  margin: 24px 0;
+}
